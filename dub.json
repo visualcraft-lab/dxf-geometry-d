@@ -1,0 +1,17 @@
+{
+  "name": "dxf-geometry",
+  "description": "Zero-dependency D library for 2D CAD and DXF geometry: polyline length, shoelace polygon area, DPI-to-mm calibration, scale conversion, and RDP simplification.",
+  "homepage": "https://imgtocad.com/",
+  "authors": [
+    "VisualCraft Lab"
+  ],
+  "copyright": "Copyright © 2026, VisualCraft Lab",
+  "license": "MIT",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
